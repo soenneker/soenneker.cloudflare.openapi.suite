@@ -46,19 +46,19 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Cloudflare.Caching" Version="11.0.607" />
-        <PackageReference Include="Soenneker.Cloudflare.DnsSettings" Version="11.0.608" />
-        <PackageReference Include="Soenneker.Cloudflare.EmailRouting" Version="11.0.607" />
+        <PackageReference Include="Soenneker.Cloudflare.Caching" Version="11.0.608" />
+        <PackageReference Include="Soenneker.Cloudflare.DnsSettings" Version="11.0.609" />
+        <PackageReference Include="Soenneker.Cloudflare.EmailRouting" Version="11.0.608" />
         <PackageReference Include="Soenneker.Cloudflare.Pages" Version="11.0.1031" />
-        <PackageReference Include="Soenneker.Cloudflare.R2" Version="11.0.183" />
-        <PackageReference Include="Soenneker.Cloudflare.Registrar" Version="11.0.187" />
-        <PackageReference Include="Soenneker.Cloudflare.ScrapeShield" Version="11.0.609" />
-        <PackageReference Include="Soenneker.Cloudflare.Security" Version="11.0.591" />
-        <PackageReference Include="Soenneker.Cloudflare.Speed" Version="11.0.608" />
-        <PackageReference Include="Soenneker.Cloudflare.Ssl" Version="11.0.605" />
-        <PackageReference Include="Soenneker.Cloudflare.WebAnalytics" Version="11.0.612" />
-        <PackageReference Include="Soenneker.Cloudflare.Workers" Version="11.0.654" />
-        <PackageReference Include="Soenneker.Cloudflare.Workers.Ai" Version="11.0.153" />
-        <PackageReference Include="Soenneker.Cloudflare.Workers.Kv" Version="11.0.247" />
+        <PackageReference Include="Soenneker.Cloudflare.R2" Version="11.0.184" />
+        <PackageReference Include="Soenneker.Cloudflare.Registrar" Version="11.0.188" />
+        <PackageReference Include="Soenneker.Cloudflare.ScrapeShield" Version="11.0.610" />
+        <PackageReference Include="Soenneker.Cloudflare.Security" Version="11.0.592" />
+        <PackageReference Include="Soenneker.Cloudflare.Speed" Version="11.0.609" />
+        <PackageReference Include="Soenneker.Cloudflare.Ssl" Version="11.0.606" />
+        <PackageReference Include="Soenneker.Cloudflare.WebAnalytics" Version="11.0.613" />
+        <PackageReference Include="Soenneker.Cloudflare.Workers" Version="11.0.655" />
+        <PackageReference Include="Soenneker.Cloudflare.Workers.Ai" Version="11.0.154" />
+        <PackageReference Include="Soenneker.Cloudflare.Workers.Kv" Version="11.0.248" />
     </ItemGroup>
 </Project>
