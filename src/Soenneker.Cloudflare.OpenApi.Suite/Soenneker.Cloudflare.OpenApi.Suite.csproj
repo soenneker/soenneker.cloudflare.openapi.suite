@@ -52,7 +52,7 @@
         <PackageReference Include="Soenneker.Cloudflare.Pages" Version="11.0.1135" />
         <PackageReference Include="Soenneker.Cloudflare.R2" Version="11.0.283" />
         <PackageReference Include="Soenneker.Cloudflare.Registrar" Version="11.0.262" />
-        <PackageReference Include="Soenneker.Cloudflare.ScrapeShield" Version="11.0.685" />
+        <PackageReference Include="Soenneker.Cloudflare.ScrapeShield" Version="11.0.686" />
         <PackageReference Include="Soenneker.Cloudflare.Security" Version="11.0.670" />
         <PackageReference Include="Soenneker.Cloudflare.Speed" Version="11.0.685" />
         <PackageReference Include="Soenneker.Cloudflare.Ssl" Version="11.0.682" />
