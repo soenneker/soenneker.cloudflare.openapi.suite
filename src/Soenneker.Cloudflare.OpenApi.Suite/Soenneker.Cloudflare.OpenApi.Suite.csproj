@@ -57,8 +57,8 @@
         <PackageReference Include="Soenneker.Cloudflare.Speed" Version="11.0.691" />
         <PackageReference Include="Soenneker.Cloudflare.Ssl" Version="11.0.688" />
         <PackageReference Include="Soenneker.Cloudflare.WebAnalytics" Version="11.0.693" />
-        <PackageReference Include="Soenneker.Cloudflare.Workers" Version="11.0.749" />
-        <PackageReference Include="Soenneker.Cloudflare.Workers.Ai" Version="11.0.251" />
+        <PackageReference Include="Soenneker.Cloudflare.Workers" Version="11.0.751" />
+        <PackageReference Include="Soenneker.Cloudflare.Workers.Ai" Version="11.0.253" />
         <PackageReference Include="Soenneker.Cloudflare.Workers.Kv" Version="11.0.330" />
     </ItemGroup>
 </Project>
